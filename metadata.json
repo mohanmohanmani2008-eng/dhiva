@@ -1,0 +1,6 @@
+{
+  "name": "MobileMart",
+  "description": "Smart mobile accessories e-commerce storefront featuring live camera barcode scanning, exact mobile model compatibility verification, and dynamic accessory combos.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
